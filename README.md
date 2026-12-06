@@ -2,6 +2,12 @@
 
 Study Slate is a Flutter coursework planner. It brings deadlines from different courses into one list so students can see what needs attention today, how much time they have budgeted, and what they have finished this week.
 
+## Demo
+
+The 33-second demo shows the running Flutter web build at phone size. It demonstrates adding coursework, searching, marking work complete, checking weekly progress, and retrieving the saved assignment after a reload.
+
+[Download the demo (MP4)](docs/study-slate-demo.mp4) · [Demo transcript](docs/demo-transcript.md)
+
 ## Features
 
 - Create assignments with a title, course, work type, due date, estimated effort, and optional notes.
@@ -13,7 +19,7 @@ Study Slate is a Flutter coursework planner. It brings deadlines from different 
 
 ## Platform and setup
 
-The app uses Flutter and Dart. The project includes Android, iOS, and web runners. Use a current stable Flutter SDK with Dart 3.10 or newer. For Android, set up Android Studio and an emulator or connect a device. For iOS, use macOS with Xcode and a simulator or device. Chrome is sufficient for the web preview.
+The app uses Flutter and Dart. The project includes Android, iOS, and web runners. Use Flutter 3.47.9 with its bundled Dart SDK to match the tested configuration. For Android, set up Android Studio and an emulator or connect a device. For iOS, use macOS with Xcode and a simulator or device. Chrome is sufficient for the web preview.
 
 - [Flutter setup](https://docs.flutter.dev/install)
 - [Android setup](https://docs.flutter.dev/platform-integration/android/setup)
@@ -42,7 +48,9 @@ flutter analyze
 flutter test
 ```
 
-The tests cover record round trips, completion status, and date boundaries. The demo shows the app workflow and a browser reload to verify persistence.
+The tests cover record round trips, completion status, and date boundaries. The main workflow was also exercised in Chrome at phone size, including validation, editing, deleting, and persistence after a reload.
+
+GitHub Actions runs analysis, tests, and the Android debug build. The workflow uploads the APK as the `study-slate-android-debug` artifact. [Android checks](https://github.com/teehpayne/study-slate/actions)
 
 ## Credits
 
