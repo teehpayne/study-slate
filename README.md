@@ -4,9 +4,9 @@ Study Slate is a Flutter coursework planner. It brings deadlines from different 
 
 ## Demo
 
-The 33-second demo shows the running Flutter web build at phone size. It demonstrates adding coursework, searching, marking work complete, checking weekly progress, and retrieving the saved assignment after a reload.
+The demo shows the running Flutter web build at phone size. It demonstrates adding coursework, searching, marking work complete, checking weekly progress, and retrieving the saved assignment after a reload.
 
-[Download the demo (MP4)](docs/study-slate-demo.mp4) · [Demo transcript](docs/demo-transcript.md)
+[Download the demo (MP4)](docs/study-slate-demo.mp4) 
 
 ## Features
 
